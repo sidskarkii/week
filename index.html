@@ -8,7 +8,11 @@
 <meta name="apple-mobile-web-app-title" content="Week">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f6">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#171716">
-<style>html{background:#faf9f6}@media(prefers-color-scheme:dark){html{background:#171716}}</style>
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default" id="bar">
+<script>matchMedia("(prefers-color-scheme: dark)").matches&&(document.getElementById("bar").content="black-translucent")</script>
+<style>html,body{background:#faf9f6}@media(prefers-color-scheme:dark){html,body{background:#171716}}</style>
 <link rel="stylesheet" href="style.css">
 <script defer src="app.js"></script>
 </head><body><div id="root"></div></body></html>

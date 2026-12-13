@@ -1,0 +1,53 @@
+{
+ "list": "wishlist",
+ "updated": "2026-12-13",
+ "note": "Prices before delivery",
+ "total_aud": 293,
+ "items": [
+  {
+   "id": "dumbbell-set-50",
+   "section": "Weights",
+   "name": "Dumbbell set, 50 kg",
+   "price": 199,
+   "shop": "Gym Direct",
+   "checked": "10 Dec",
+   "art": "dumbbells",
+   "why": "Steel handles, up to 25 kg in each hand. Pick 50kg on the page.",
+   "link": "https://gymdirect.com.au/products/muscle-motion-adjustable-rubber-coated-dumbbells?variant=42076025520321"
+  },
+  {
+   "id": "barbell-140",
+   "section": "Weights",
+   "name": "Barbell, 140 cm",
+   "price": 55,
+   "shop": "Gym Direct",
+   "checked": "13 Dec",
+   "art": "barbell",
+   "why": "Same 28 mm bar as the dumbbell handles, so the plates are shared.",
+   "link": "https://gymdirect.com.au/products/standard-barbell-140cm"
+  },
+  {
+   "id": "light-pairs",
+   "section": "Weights",
+   "name": "Light pairs, 1, 2 and 3 kg",
+   "price": 39,
+   "shop": "Kmart",
+   "checked": "10 Dec",
+   "art": "light-pairs",
+   "why": "For side raises and rear flies. Click and collect.",
+   "link": "https://www.kmart.com.au/product/home-fitness-dumbbell-set-43789467/"
+  },
+  {
+   "id": "extra-plates",
+   "section": "Later",
+   "name": "Extra plates",
+   "price": 9.5,
+   "from_price": true,
+   "shop": "Gym Direct",
+   "checked": "13 Dec",
+   "art": "plates",
+   "why": "Sold in pairs, 1.25 to 20 kg. Only buy ones that fit a 28 mm bar.",
+   "link": "https://gymdirect.com.au/products/muscle-motion-rubber-coated-standard-weight-plates"
+  }
+ ]
+}

@@ -23,7 +23,8 @@
   -webkit-text-size-adjust: 100%;
   font-variant-numeric: tabular-nums;
 }
-:root.dark {
+@media (prefers-color-scheme: dark) {
+  :root {
   color-scheme: dark;
   --paper: #171716;
   --ink: #faf9f6;
@@ -35,6 +36,9 @@
   --rim: #ffffff2b;
   --shade: #0005;
 }
+}
+html, body { background: #faf9f6; }
+@media (prefers-color-scheme: dark) { html, body { background: #171716; } }
 * {
   box-sizing: border-box;
   -webkit-tap-highlight-color: transparent;
@@ -65,7 +69,7 @@ button {
   min-width: 44px;
   cursor: pointer;
   touch-action: manipulation;
-  transition: transform 0.16s;
+  transition: transform 0.14s var(--out);
 }
 button:active {
   transform: scale(0.97);
@@ -726,3 +730,52 @@ button { user-select: none; -webkit-user-select: none; -webkit-touch-callout: no
 }
 .page-shop nav::before { inset: 0; background: var(--paper); }
 .page-shop .groceries { margin-bottom: 18px; scroll-margin-top: calc(env(safe-area-inset-top) + 70px); }
+
+/* Motion */
+:root { --out: cubic-bezier(0.23, 1, 0.32, 1); --drawer: cubic-bezier(0.32, 0.72, 0, 1); }
+.block:active, .week:active { transform: scale(0.985); }
+.grab { touch-action: none; margin: -20px -24px 16px; padding: 20px 24px 0; }
+dialog .between.grab:first-child { margin-bottom: 16px; }
+dialog:focus { outline: none; }
+dialog { max-height: 88svh; overscroll-behavior: contain; will-change: transform; }
+dialog[open] { animation: rise 0.36s var(--drawer); }
+dialog::backdrop { animation: dim 0.24s var(--out); transition: background 0.22s; }
+dialog[data-leaving]::backdrop { background: #0000; }
+@keyframes rise { from { transform: translateY(100%); } }
+@keyframes dim { from { background: #0000; } }
+
+/* The painted title draws back into the top bar, tied to the finger. */
+@supports (animation-timeline: view()) {
+  .mast > .word, .mast > .detail { animation: settle linear both; animation-timeline: view(); animation-range: exit 0% exit 85%; transform-origin: 0 100%; }
+  .mast { view-timeline: none; }
+  @keyframes settle { to { opacity: 0; transform: scale(0.9); } }
+}
+
+/* First open only: the rows follow the title in. */
+html:not([data-way]) .mast { animation: enter 0.34s var(--out) both; }
+html:not([data-way]) .block { animation: enter 0.3s var(--out) both; }
+html:not([data-way]) .block:nth-child(1) { animation-delay: 0.05s; }
+html:not([data-way]) .block:nth-child(2) { animation-delay: 0.09s; }
+html:not([data-way]) .block:nth-child(3) { animation-delay: 0.12s; }
+html:not([data-way]) .block:nth-child(4) { animation-delay: 0.14s; }
+@keyframes enter { from { opacity: 0; transform: translateY(8px); } }
+.check strong, .check small { transition: opacity 0.18s var(--out); }
+
+/* Wishlist */
+.page-wish main, main.page-wish { padding-bottom: calc(28px + var(--safe)); }
+.gear { display: block; width: 82%; height: auto; margin: 18px auto 0; }
+.wishes { padding-top: 22px; }
+.wishes h2 { font-size: 1.35rem; margin-bottom: 6px; }
+.wish { padding: 8px 0 14px; }
+.wish .check { width: 100%; min-height: 60px; align-items: flex-start; }
+.wish .check > span:first-child { margin-top: 1px; }
+.wish .check small { line-height: 1.35; margin-top: 4px; }
+.wish a { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-left: 39px; color: inherit; text-decoration: none; transition: transform 0.14s var(--out); touch-action: manipulation; }
+.wish a:active { transform: scale(0.985); }
+.wish a span { font-weight: 600; white-space: nowrap; }
+.wish a small { white-space: nowrap; }
+.wish a svg { margin-left: auto; color: var(--sub); }
+
+@media (prefers-reduced-motion: reduce) {
+  .mast > .word, .mast > .detail { animation: none !important; }
+}
