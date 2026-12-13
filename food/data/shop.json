@@ -1,0 +1,708 @@
+{
+ "list": "monday-14-dec",
+ "title": "Monday shop",
+ "store": "Coles Woy Woy",
+ "prices_checked": "2026-12-13",
+ "updated": "2026-12-13T22:14+11:00",
+ "total_aud": 167.03,
+ "items": [
+  {
+   "id": "chicken-breast",
+   "section": "Meat",
+   "name": "Chicken breast, 1.6 kg",
+   "buy": 1,
+   "use": [
+    "bulgogi"
+   ],
+   "coles": {
+    "id": 2263179,
+    "product": "Coles RSPCA Chicken Breast Fillets Large Pack",
+    "size": "about 1.4 kg",
+    "price_aud": 15.4
+   },
+   "alternative": "Chicken thigh fillets work too: large pack, about 1.2 kg, A$17.40",
+   "note": "Add one loose fillet from the deli to reach 1.6 kg"
+  },
+  {
+   "id": "chicken-breast-deli",
+   "section": "Meat",
+   "name": "One extra breast fillet (deli)",
+   "buy": 1,
+   "use": [
+    "bulgogi"
+   ],
+   "coles": {
+    "id": 2271199,
+    "product": "Coles Deli RSPCA Chicken Breast Fillet",
+    "size": "about 300 g",
+    "price_aud": 3.6
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "chicken-mince",
+   "section": "Meat",
+   "name": "Chicken mince, 870 g",
+   "buy": 2,
+   "use": [
+    "keema"
+   ],
+   "coles": {
+    "id": 4352145,
+    "product": "Coles RSPCA Chicken Mince",
+    "size": "500 g",
+    "price_aud": 6.5
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "chicken-sausage",
+   "section": "Meat",
+   "name": "Chicken sausages, 300 g needed",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 3923648,
+    "product": "Coles Chicken Sage and Thyme Sausages",
+    "size": "550 g",
+    "price_aud": 6.5
+   },
+   "alternative": "Peppercorn Extra Lean Chicken Sausages, 450 g, A$10",
+   "note": "Squeeze the meat out of the skins"
+  },
+  {
+   "id": "eggs",
+   "section": "Fridge",
+   "name": "Eggs",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 4932940,
+    "product": "Pace Farm Free Range 12 Pack",
+    "size": "600 g",
+    "price_aud": 6.6
+   },
+   "alternative": null,
+   "note": "8 for the burritos"
+  },
+  {
+   "id": "cottage-cheese",
+   "section": "Fridge",
+   "name": "Cottage cheese, 200 g needed",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 3271922,
+    "product": "Brancourts Classic Cottage Cheese",
+    "size": "250 g",
+    "price_aud": 5.75
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "cheddar",
+   "section": "Fridge",
+   "name": "Cheddar, 160 g needed",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 293995,
+    "product": "Coles Tasty Cheese Block",
+    "size": "500 g",
+    "price_aud": 6.6
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "mozzarella",
+   "section": "Fridge",
+   "name": "Shredded mozzarella, 225 g needed",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 9508026,
+    "product": "Coles Shredded Mozzarella",
+    "size": "250 g",
+    "price_aud": 5.5
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "cream",
+   "section": "Fridge",
+   "name": "Thickened cream",
+   "buy": 1,
+   "use": [
+    "keema",
+    "shakes"
+   ],
+   "coles": {
+    "id": 246973,
+    "product": "Coles Thickened Cream",
+    "size": "300 mL",
+    "price_aud": 3.2
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "milk",
+   "section": "Fridge",
+   "name": "Full cream milk",
+   "buy": 1,
+   "use": [
+    "shakes"
+   ],
+   "coles": {
+    "id": 439693,
+    "product": "Coles Full Cream Milk",
+    "size": "2 L",
+    "price_aud": 3.4
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "yoghurt",
+   "section": "Fridge",
+   "name": "Plain yoghurt",
+   "buy": 1,
+   "use": [
+    "shakes"
+   ],
+   "coles": {
+    "id": 5588963,
+    "product": "Farmers Union Greek Style Natural Yoghurt",
+    "size": "500 g",
+    "price_aud": 5.3
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "onions",
+   "section": "Veg and fruit",
+   "name": "Brown onions",
+   "buy": 1,
+   "use": [
+    "bulgogi",
+    "keema"
+   ],
+   "coles": {
+    "id": 4803991,
+    "product": "Coles Brown Onions",
+    "size": "1 kg",
+    "price_aud": 4.0
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "spring-onion",
+   "section": "Veg and fruit",
+   "name": "Spring onions",
+   "buy": 1,
+   "use": [
+    "bulgogi"
+   ],
+   "coles": {
+    "id": 408419,
+    "product": "Coles Spring Onions",
+    "size": "1 bunch",
+    "price_aud": 3.0
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "capsicum",
+   "section": "Veg and fruit",
+   "name": "Green capsicum",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 7214862,
+    "product": "Coles Green Capsicum Loose",
+    "size": "about 220 g",
+    "price_aud": 2.18
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "chives",
+   "section": "Veg and fruit",
+   "name": "Chives",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 3214747,
+    "product": "Coles Herb Punnet Chives",
+    "size": "10 g",
+    "price_aud": 3.5
+   },
+   "alternative": "Skip it and use the green ends of the spring onions",
+   "note": null
+  },
+  {
+   "id": "tomatoes",
+   "section": "Veg and fruit",
+   "name": "Tomatoes, 400 g needed",
+   "buy": 1,
+   "use": [
+    "keema"
+   ],
+   "coles": {
+    "id": 4835171,
+    "product": "Coles Vine Ripened Tomatoes",
+    "size": "500 g",
+    "price_aud": 2.9
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "ginger",
+   "section": "Veg and fruit",
+   "name": "Ginger, small knob",
+   "buy": 1,
+   "use": [
+    "keema"
+   ],
+   "coles": {
+    "id": 5034484,
+    "product": "Coles Australian Ginger Loose",
+    "size": "about 130 g",
+    "price_aud": 4.29
+   },
+   "alternative": null,
+   "note": "Snap off a small piece, you need about 25 g"
+  },
+  {
+   "id": "green-chilli",
+   "section": "Veg and fruit",
+   "name": "Green chillies",
+   "buy": 2,
+   "use": [
+    "keema"
+   ],
+   "coles": {
+    "id": 8760846,
+    "product": "Coles Green Chillies",
+    "size": "about 22 g",
+    "price_aud": 0.73
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "coriander",
+   "section": "Veg and fruit",
+   "name": "Fresh coriander",
+   "buy": 1,
+   "use": [
+    "keema"
+   ],
+   "coles": {
+    "id": 4575321,
+    "product": "Coles Coriander",
+    "size": "1 bunch",
+    "price_aud": 3.5
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "bananas",
+   "section": "Veg and fruit",
+   "name": "Bananas",
+   "buy": 3,
+   "use": [
+    "shakes"
+   ],
+   "coles": {
+    "id": 409499,
+    "product": "Coles Bananas",
+    "size": "about 170 g",
+    "price_aud": 0.6
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "mango",
+   "section": "Freezer",
+   "name": "Frozen mango",
+   "buy": 1,
+   "use": [
+    "shakes"
+   ],
+   "coles": {
+    "id": 1301170,
+    "product": "Coles Frozen Diced Mango",
+    "size": "500 g",
+    "price_aud": 6.5
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "peas",
+   "section": "Freezer",
+   "name": "Frozen peas",
+   "buy": 1,
+   "use": [
+    "keema"
+   ],
+   "coles": {
+    "id": 399067,
+    "product": "Coles Simply Peas",
+    "size": "1 kg",
+    "price_aud": 2.5
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "gochujang",
+   "section": "Sauces",
+   "name": "Gochujang (Korean chilli paste)",
+   "buy": 1,
+   "use": [
+    "bulgogi"
+   ],
+   "coles": {
+    "id": 3328768,
+    "product": "Ottogi Gochujang Hot Pepper Paste",
+    "size": "170 g",
+    "price_aud": 3.2
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "soy",
+   "section": "Sauces",
+   "name": "Soy sauce",
+   "buy": 1,
+   "use": [
+    "bulgogi"
+   ],
+   "coles": {
+    "id": 4205912,
+    "product": "Coles Asia Soy Sauce",
+    "size": "500 mL",
+    "price_aud": 3.0
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "mirin",
+   "section": "Sauces",
+   "name": "Mirin",
+   "buy": 1,
+   "use": [
+    "bulgogi"
+   ],
+   "coles": {
+    "id": 3743759,
+    "product": "Obento Mirin Seasoning",
+    "size": "250 mL",
+    "price_aud": 4.4
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "sesame-oil",
+   "section": "Sauces",
+   "name": "Sesame oil",
+   "buy": 1,
+   "use": [
+    "bulgogi"
+   ],
+   "coles": {
+    "id": null,
+    "product": "Yeo's Sesame Oil",
+    "size": "150 mL",
+    "price_aud": 4.0
+   },
+   "alternative": "Coles Asia Sesame Oil, 370 mL, A$8.60",
+   "note": "On special"
+  },
+  {
+   "id": "minced-garlic",
+   "section": "Sauces",
+   "name": "Minced garlic, jar",
+   "buy": 1,
+   "use": [
+    "bulgogi",
+    "keema"
+   ],
+   "coles": {
+    "id": 5493277,
+    "product": "Coles Minced Garlic",
+    "size": "250 g",
+    "price_aud": 1.25
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "ketchup",
+   "section": "Sauces",
+   "name": "Ketchup",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 5328995,
+    "product": "Heinz Ketchup",
+    "size": "500 mL",
+    "price_aud": 5.2
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "mayo",
+   "section": "Sauces",
+   "name": "Mayonnaise",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 2454789,
+    "product": "Coles Whole Egg Mayonnaise",
+    "size": "445 g",
+    "price_aud": 2.8
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "sundried-tomato",
+   "section": "Sauces",
+   "name": "Semi-dried tomatoes in oil",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 8507877,
+    "product": "Sandhurst Semi Sundried Tomatoes",
+    "size": "270 g",
+    "price_aud": 5.0
+   },
+   "alternative": null,
+   "note": "Softer than fully dried. Chop them small"
+  },
+  {
+   "id": "wraps",
+   "section": "Bakery and rice",
+   "name": "Jumbo tortilla wraps, 6",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 3479027,
+    "product": "Coles Jumbo Tortilla Wraps 6 Pack",
+    "size": "545 g",
+    "price_aud": 4.8
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "rice",
+   "section": "Bakery and rice",
+   "name": "Rice",
+   "buy": 1,
+   "use": [
+    "bulgogi",
+    "keema"
+   ],
+   "coles": {
+    "id": 9540299,
+    "product": "Coles Jasmine Rice",
+    "size": "2 kg",
+    "price_aud": 5.5
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "paprika",
+   "section": "Spices",
+   "name": "Sweet paprika",
+   "buy": 1,
+   "use": [
+    "bulgogi"
+   ],
+   "coles": {
+    "id": 286956,
+    "product": "Hoyts Hungarian Sweet Paprika",
+    "size": "100 g",
+    "price_aud": 3.2
+   },
+   "alternative": null,
+   "note": "Replaces Korean chilli flakes, which this Coles does not stock"
+  },
+  {
+   "id": "chilli-powder",
+   "section": "Spices",
+   "name": "Hot chilli powder",
+   "buy": 1,
+   "use": [
+    "bulgogi",
+    "keema"
+   ],
+   "coles": {
+    "id": 8983636,
+    "product": "Coles Chillies Ground Hot",
+    "size": "43 g",
+    "price_aud": 2.3
+   },
+   "alternative": null,
+   "note": "1 part to 3 parts paprika"
+  },
+  {
+   "id": "garam-masala",
+   "section": "Spices",
+   "name": "Garam masala",
+   "buy": 1,
+   "use": [
+    "keema"
+   ],
+   "coles": {
+    "id": 8987477,
+    "product": "Coles Garam Masala",
+    "size": "42 g",
+    "price_aud": 3.2
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "turmeric",
+   "section": "Spices",
+   "name": "Turmeric",
+   "buy": 1,
+   "use": [
+    "keema"
+   ],
+   "coles": {
+    "id": 286912,
+    "product": "Hoyts Turmeric",
+    "size": "25 g",
+    "price_aud": 2.0
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "garlic-powder",
+   "section": "Spices",
+   "name": "Garlic powder",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 287041,
+    "product": "Hoyts Garlic Powder",
+    "size": "25 g",
+    "price_aud": 1.8
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "freezer-bags",
+   "section": "For storing",
+   "name": "Zip freezer bags",
+   "buy": 1,
+   "use": [
+    "everything"
+   ],
+   "coles": {
+    "id": 4486390,
+    "product": "Coles Medium Resealable Storage Bags 30 Pack",
+    "size": "30 pack",
+    "price_aud": 2.8
+   },
+   "alternative": null,
+   "note": null
+  },
+  {
+   "id": "foil",
+   "section": "For storing",
+   "name": "Foil",
+   "buy": 1,
+   "use": [
+    "burritos"
+   ],
+   "coles": {
+    "id": 5896660,
+    "product": "Coles Simply Aluminium Foil",
+    "size": "10 m",
+    "price_aud": 2.1
+   },
+   "alternative": null,
+   "note": null
+  }
+ ],
+ "check_at_home": [
+  "Cooking oil",
+  "Salt and black pepper",
+  "Sugar",
+  "Whey powder"
+ ],
+ "optional": [
+  {
+   "id": "maple-syrup",
+   "name": "Maple syrup",
+   "coles": "Coles Finest Pure Canadian Maple Syrup, 250 mL, A$6",
+   "note": "Sugar or honey is fine in the banana milk instead"
+  },
+  {
+   "id": "vanilla",
+   "name": "Vanilla extract",
+   "coles": "Queen Organic Vanilla Extract, 50 mL, A$4",
+   "note": "Leave it out if you like"
+  }
+ ],
+ "not_at_this_store": [
+  {
+   "name": "Korean chilli flakes (gochugaru)",
+   "instead": "Sweet paprika and hot chilli powder, 3 to 1"
+  },
+  {
+   "name": "Curry leaves",
+   "instead": "Leave them out of the keema"
+  }
+ ]
+}
