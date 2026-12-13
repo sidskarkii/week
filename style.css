@@ -733,6 +733,8 @@ button { user-select: none; -webkit-user-select: none; -webkit-touch-callout: no
 
 /* Motion */
 :root { --out: cubic-bezier(0.23, 1, 0.32, 1); --drawer: cubic-bezier(0.32, 0.72, 0, 1); }
+/* Content sliding in from the side must never make the page scroll sideways. clip, unlike hidden, keeps the top bar sticky. */
+main { overflow-x: clip; }
 .block:active, .week:active { transform: scale(0.985); }
 .grab { touch-action: none; margin: -20px -24px 16px; padding: 20px 24px 0; }
 dialog .between.grab:first-child { margin-bottom: 16px; }
